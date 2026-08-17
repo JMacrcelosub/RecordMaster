@@ -2,11 +2,11 @@
    <img src="prev/main_app_icon.png" alt="" width="150px">
 </div>
 <h1 align="center">
- RecordMaster
+ RecordPoet
 </h1>
    <div  align="center">
-      <img src="https://img.shields.io/github/license/runtimepoet/RecordMaster?style=for-the-badge&color=cba6f7&labelColor=302D41">
-      <img src="https://img.shields.io/github/last-commit/runtimepoet/RecordMaster?style=for-the-badge&color=b1d18a&labelColor=1f3701">
+      <img src="https://img.shields.io/github/license/runtimepoet/RecordPoet?style=for-the-badge&color=cba6f7&labelColor=302D41">
+      <img src="https://img.shields.io/github/last-commit/runtimepoet/RecordPoet?style=for-the-badge&color=b1d18a&labelColor=1f3701">
       <br>
       <br>
       <br>
@@ -16,11 +16,11 @@
 
  <div align="center">
 
-[Contact](https://github.com/runtimepoet/RecordMaster?tab=readme-ov-file#contact) • [License](https://github.com/runtimepoet/RecordMaster?tab=readme-ov-file#license)
+[Contact](https://github.com/runtimepoet/RecordPoet?tab=readme-ov-file#contact) • [License](https://github.com/runtimepoet/RecordPoet?tab=readme-ov-file#license)
 
  </div>
        <div align="center">
-   <h3>RecordMaster: inspired by the Google Pixel Recorder app</h3>
+   <h3>RecordPoet: inspired by the Google Pixel Recorder app</h3>
 
    </div>
 <div align="center">
